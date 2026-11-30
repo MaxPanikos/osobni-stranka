@@ -1,6 +1,6 @@
 :root {
     --text-color: #141a15;
-    --text-muted: #424d44;
+    --text-muted: #323732;
     --header-text-color: #141a15;
     --nav-text-color: rgba(23, 28, 23, 0.7);
 
@@ -23,7 +23,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
       --text-color: #eef2ef;
-      --text-muted: #b0bdb4;
+      --text-muted: #c1cac5;
       --header-text-color: #eef2ef;
       --nav-text-color: rgba(200, 255, 204, 0.7);
 
@@ -61,7 +61,7 @@ body{
 
 p {
     color: var(--text-color);
-    font-size: 1rem;
+    font-size: 1.05rem;
     line-height: 1.5;
     margin-bottom: 0.3rem;
     padding: 0;
@@ -134,8 +134,7 @@ img {
 
 main {
     max-width: 100%;
-    margin: 0 auto;
-    padding: 2rem 1rem;
+    margin: 1rem auto;
     gap: 2.5rem;
 }
 
@@ -155,13 +154,13 @@ h1{
 }
 
 h2{
-    font-size: 2rem;
+    font-size: 2.2rem;
     color: var(--text-color);
     margin-bottom: 1rem;
 }
 
 h3{
-    font-size: 1.5rem;
+    font-size: 1.7rem;
     color: var(--text-color);
 }
 #o-mne{
@@ -179,14 +178,7 @@ h3{
 
 #projekty {
     width: auto;
-    display: flex;
-    flex-direction: column;
     grid-area: projekty;
-    gap: 1.25rem;
-}
-
-#projekty h2 {
-    margin-bottom: 0;
 }
 
 #projekty .card p {
@@ -205,26 +197,41 @@ h3{
     border-radius: 1.25rem;
     padding: 1.5rem;
     box-shadow: 0 8px 24px var(--shadow-color);
+    margin-bottom: 1rem;
 }
 table {
     width: 100%;
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
+    border-collapse: separate;
+    border-spacing: 0;
     overflow: hidden;
 }
-
 caption {
     text-align: left;
-    font-weight: 600;
+    font-size: 1.2rem;
+    font-weight: bold;
     margin-bottom: 0.5rem;
     color: var(--text-muted);
 }
-
 th,
 td {
     padding: 0.5rem 1rem;
     text-align: left;
-    border-bottom: 1px solid var(--border-color);
+    border: 1px solid var(--border-color);
+}
+thead th:first-child {
+    border-top-left-radius: 1rem;
+}
+
+thead th:last-child {
+    border-top-right-radius: 1rem;
+}
+tbody tr:last-child th:first-child,
+tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 1rem;
+}
+
+tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 1rem;
 }
 thead th {
     background-color: var(--primary-color);
