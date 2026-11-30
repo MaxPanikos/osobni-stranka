@@ -1,13 +1,226 @@
 :root {
-    --text-color: black;
+    --text-color: #0e0e0e;
+    --text-muted: #525951;
+    --header-text-color: #000000;
+
+    --background-color: #e8e4db;
+    --surface-color: #F3F1E7;
+    --border-color: #bdc8bd;
+
+    --shadow-color: rgba(0, 0, 0, 0.3);
+
+    --primary-color: #66ac76;
+    --secondary-color: #b8ae4d;
+    --accent-color: #455e4c;
+    --link: #25573C;
 }
+
 @media (prefers-color-scheme: dark) {
   :root {
     /* TODO */
   }
 }
+html{
+    scroll-behavior: smooth;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
 
+p {
+    color: var(--text-color);
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 0.3rem;
+    padding: 0;
+}
 
+:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: transparent;
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    border-radius: 0 0 8px 8px;
+    z-index: 1000;
+    text-decoration: none;
+    font-weight: 600;
+}
+.skip-link:focus {
+    left: 1rem;
+}
+a {
+    color: var(--link);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.site-header {
+    background-color: var(--primary-color);
+    color: var(--header-text-color);
+    padding: 0 1.5rem;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+.site-header nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.site-header nav a {
+    display: inline-block;
+    color: var(--header-text-color);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 0.9rem;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.site-header nav a:hover {
+    background-color: var(--accent-color);
+    color: #14261C;
+}
+
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+#obsah {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 0;
+    grid-template-areas:
+    "o-mne projekty dovednosti"
+    "o-mne kontakt dovednosti"
+}
+
+h1{
+    font-size: 4rem;
+    color: var(--text-color);
+}
+
+h2{
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+h3{
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+#o-mne{
+    grid-area: o-mne;
+}
+#o-mne-nadpis{
+    color: var(--text-color);
+}
+#o-mne img {
+    width: 12rem;
+    margin-bottom: 1rem;
+}
+
+#dovednosti {
+    grid-area: dovednosti;
+}
+
+#projekty {
+    display: flex;
+    flex-direction: column;
+    grid-area: projekty;
+    gap: 1.25rem;
+}
+
+#projekty h2 {
+    margin-bottom: 0;
+}
+
+#projekty .card p {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+#kontakt {
+    grid-area: kontakt;
+}
+
+.card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 1.5rem;
+    padding: 1rem 2rem;
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+caption {
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+}
+
+th,
+td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+thead {
+    border-radius: 1rem 1rem 0 0;
+}
+thead th {
+    background-color: var(--primary-color);
+    color: var(--header-text-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--text-color);
+    border-top: 1px solid var(--border-color);
+    margin-top: 2rem;
+}
+
+address {
+    font-style: normal;
+}
 
 @media (min-width: 40em) {
   /* TODO */
