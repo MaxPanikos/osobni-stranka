@@ -9,7 +9,7 @@
 
     --shadow-color: rgba(0, 0, 0, 0.3);
 
-    --primary-color: #66ac76;
+    --primary-color: #9ebfa6;
     --secondary-color: #b8ae4d;
     --accent-color: #455e4c;
     --link: #25573C;
@@ -26,6 +26,7 @@ html{
 *{
     padding: 0;
     margin: 0;
+    display: block;
 }
 body{
     font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -71,7 +72,7 @@ img {
     max-width: 100%;
     height: auto;
     display: block;
-    border-radius: 8px;
+    border-radius: 1rem;
 }
 
 .site-header {
@@ -104,7 +105,7 @@ img {
 }
 
 main {
-    max-width: 60rem;
+    max-width: 100%;
     margin: 0 auto;
     padding: 2rem 1rem;
     display: flex;
@@ -113,9 +114,10 @@ main {
 }
 
 #obsah {
+    justify-content: center;
     display: grid;
-    grid-template-columns: repeat(3, minmax(200px, 1fr));
-    gap: 0;
+    grid-template-columns: minmax(150px, 350px) minmax(500px, 900px) minmax(150px, 350px);
+    gap: 1rem;
     grid-template-areas:
     "o-mne projekty dovednosti"
     "o-mne kontakt dovednosti"
@@ -128,23 +130,20 @@ h1{
 
 h2{
     font-size: 2rem;
-    color: var(--primary-color);
+    color: var(--text-color);
     margin-bottom: 1rem;
 }
 
 h3{
     font-size: 1.5rem;
     color: var(--text-color);
-    margin-bottom: 0.5rem;
 }
 #o-mne{
     grid-area: o-mne;
 }
-#o-mne-nadpis{
-    color: var(--text-color);
-}
 #o-mne img {
-    width: 12rem;
+    width: 100%;
+    height: auto;
     margin-bottom: 1rem;
 }
 
@@ -153,6 +152,7 @@ h3{
 }
 
 #projekty {
+    width: auto;
     display: flex;
     flex-direction: column;
     grid-area: projekty;
@@ -184,7 +184,6 @@ table {
     border-collapse: collapse;
     background-color: var(--surface-color);
     border: 1px solid var(--border-color);
-    border-radius: 1rem;
     overflow: hidden;
 }
 
@@ -197,12 +196,9 @@ caption {
 
 th,
 td {
-    padding: 0.75rem 1rem;
+    padding: 0.5rem 1rem;
     text-align: left;
     border-bottom: 1px solid var(--border-color);
-}
-thead {
-    border-radius: 1rem 1rem 0 0;
 }
 thead th {
     background-color: var(--primary-color);
