@@ -450,8 +450,6 @@ address {
         --shadow-color: rgba(0, 0, 0, 0);
     }
 }
-
-/* --- Omezený pohyb --- */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
