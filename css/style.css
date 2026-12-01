@@ -76,7 +76,7 @@ p {
     position: absolute;
     left: -9999px;
     top: 0;
-    background: transparent;
+    background: var(--accent-color);
     color: #ffffff;
     padding: 0.75rem 1rem;
     border-radius: 0 0 8px 8px;
