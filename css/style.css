@@ -260,7 +260,6 @@ footer {
 address {
     font-style: normal;
 }
-
 @media (forced-colors: active) {
     body {
         background-color: Canvas;
