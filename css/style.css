@@ -261,3 +261,58 @@ address {
     font-style: normal;
 }
 
+@media (prefers-contrast: more) {
+    :root {
+        --text-color: #000000;
+        --text-muted: #111111;
+        --header-text-color: #000000;
+        --nav-text-color: #000000;
+        --background-color: #ffffff;
+        --surface-color: #ffffff;
+        --border-color: #000000;
+        --glass-bg: #ffffff;
+        --glass-border: #000000;
+        --primary-color: #d9ead3;
+        --accent-color: #000000;
+        --link: #003d1f;
+        --shadow-color: rgba(0, 0, 0, 0);
+    }
+
+    body,
+    .card {
+        background-image: none;
+    }
+
+    a,
+    .site-header nav a {
+        text-decoration: underline;
+    }
+
+    .card {
+        border: 2px solid var(--border-color);
+        box-shadow: none;
+    }
+
+    th,
+    td {
+        border-width: 2px;
+    }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+    :root {
+        --text-color: #ffffff;
+        --text-muted: #f0f0f0;
+        --header-text-color: #ffffff;
+        --nav-text-color: #ffffff;
+        --background-color: #000000;
+        --surface-color: #000000;
+        --border-color: #ffffff;
+        --glass-bg: #000000;
+        --glass-border: #ffffff;
+        --primary-color: #0c1e18;
+        --accent-color: #ffffff;
+        --link: #8affc1;
+        --shadow-color: rgba(0, 0, 0, 0);
+    }
+}
