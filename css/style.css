@@ -261,17 +261,49 @@ address {
     font-style: normal;
 }
 
-@media (prefers-reduced-transparency: reduce) {
-    :root {
-        --glass-bg: var(--surface-color);
-        --glass-border: var(--border-color);
-        --nav-text-color: var(--header-text-color);
+@media (forced-colors: active) {
+    body {
+        background-color: Canvas;
+        color: CanvasText;
+    }
+
+    a,
+    .site-header nav a {
+        color: LinkText;
+    }
+
+    .site-header,
+    footer {
+        background-color: Canvas;
+        color: CanvasText;
+        border-color: CanvasText;
     }
 
     .card {
-        background-color: var(--surface-color);
+        background: Canvas;
+        border: 2px solid CanvasText;
         backdrop-filter: none;
-        -webkit-backdrop-filter: none;
-        border-color: var(--border-color);
+        box-shadow: none;
+    }
+
+    thead th {
+        background-color: Canvas;
+        color: CanvasText;
+        border: 2px solid CanvasText;
+    }
+
+    th,
+    td {
+        border: 1px solid CanvasText;
+    }
+
+    :focus-visible {
+        outline: 3px solid Highlight;
+        outline-offset: 3px;
+    }
+
+    .skip-link:focus {
+        background: Highlight;
+        color: HighlightText;
     }
 }
