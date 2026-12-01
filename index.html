@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Max Páník – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -13,7 +12,7 @@
 
   <header class="site-header">
     <h1>Max Páník</h1>
-    <p>Jsem zvídavý člověk, který se nebojí objevovat nové věci.</p>
+    <p><strong>Jsem zvídavý člověk, který se nebojí objevovat nové věci.</strong></p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -23,23 +22,29 @@
       </ul>
     </nav>
   </header>
-
   <main id="obsah">
-
-    <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
+    <section id="o-mne"  aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>17 let, student SPŠE Ječná</p>
+      <img src="img/MojeFoto.webp" alt="Fotografie mého obličeje.">
+      <p>17 let, student SPŠE Ječná. Programátor nejraději v Javě.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>Finance Manager</h3>
+        <h3>Finance Manager - aplikace</h3>
         <p>Aplikace pro správu osobních financí.</p>
+        <img src="img/FinanceManager.webp" alt="Obrázek hlavní stránky v aplikaci.">
+      </article>
+      <article class="card">
+        <h3>MusicHub - server</h3>
+        <p>Vlastní "mini spotify".</p>
+        <img src="img/MusicHub.webp" alt="Obrázek výpisu z konzole serveru.">
+      </article>
+      <article class="card">
+        <h3>Loupež v půlnočním expresu - konzolová hra</h3>
+        <p>Hra volně upravovatelná pomocí JSONu.</p>
+        <img src="img/Hra.webp" alt="Obrázek začátku hry.">
       </article>
     </section>
 
@@ -48,28 +53,36 @@
       <table>
         <caption>Tabulka dovedností</caption>
         <thead>
-          <tr>
-            <th scope="col">Dovednost</th>
-            <th scope="col">Úroveň</th>
-          </tr>
-        </thead>
-        <thead>
-          <tr>
-            <th scope="col">Java</th>
-            <td>6-7</td>
-          </tr>
+        <tr>
+          <th scope="col">Dovednost</th>
+          <th scope="col">Úroveň</th>
+        </tr>
         </thead>
         <tbody>
-          <tr>
-            <th scope="row">Tiktok</th>
-            <td>Final Boss</td>
-          </tr>
-        </tbody>
-        <tbody>
-          <tr>
-            <th scope="row">AI</th>
-            <td>9999</td>
-          </tr>
+        <tr>
+          <th scope="row">Java</th>
+          <td>Pokročilý++</td>
+        </tr>
+        <tr>
+          <th scope="row">C#</th>
+          <td>Mírně pokročilý</td>
+        </tr>
+        <tr>
+          <th scope="row">C++</th>
+          <td>Mírně pokročilý</td>
+        </tr>
+        <tr>
+          <th scope="row">HTML</th>
+          <td>Mírně pokročilý</td>
+        </tr>
+        <tr>
+          <th scope="row">CSS</th>
+          <td>Mírně pokročilý</td>
+        </tr>
+        <tr>
+          <th scope="row">SQL</th>
+          <td>Začátečník</td>
+        </tr>
         </tbody>
       </table>
     </section>
@@ -77,15 +90,12 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
         <p>E-mail: <a href="mailto:maxpanik1@gmail.com">maxpanik1@gmail.com</a></p>
       </address>
     </section>
-
   </main>
-
   <footer>
-    <p>© 2026 Max Páník</p>
+    <p>©2026 Max Páník</p>
   </footer>
 </body>
 </html>
