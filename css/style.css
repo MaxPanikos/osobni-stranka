@@ -27,7 +27,7 @@
       --header-text-color: #eef2ef;
       --nav-text-color: rgba(200, 255, 204, 0.7);
 
-      --background-color: #13201a;
+      --background-color: #17201d;
       --surface-color: #18241e;
       --border-color: #2b3d33;
       --shadow-color: rgba(0, 0, 0, 0.45);
@@ -99,31 +99,41 @@ img {
 }
 
 .site-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+        "jmeno nav"
+        "motto nav";
+    align-items: center;
+    column-gap: 2rem;
     background-color: var(--primary-color);
     color: var(--header-text-color);
-    padding: 0 1.5rem;
+    padding: 0 3rem 0.5rem 3rem;
     border-bottom: 1px solid var(--accent-color);
 }
-
-.site-header p{
+.site-header h1 {
+    grid-area: jmeno;
+    font-weight: bold;
+}
+.site-header p {
+    grid-area: motto;
     font-size: 1.2rem;
 }
-
 .site-header nav {
+    grid-area: nav;
     margin: 0.5rem 0;
 }
-
 .site-header nav ul {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
-    gap: 1.5rem;
+    gap: 2rem;
 }
 .site-header nav a {
     display: inline-block;
     color: var(--nav-text-color);
     text-decoration: none;
-    font-size: 1.5rem;
+    font-size: 1.75rem;
     font-weight: bold;
     transition: color 0.25s ease, text-decoration-color 0.25s ease;
 }
@@ -142,7 +152,7 @@ main {
 #obsah {
     justify-content: center;
     display: grid;
-    grid-template-columns: minmax(150px, 350px) minmax(500px, 900px) minmax(150px, 350px);
+    grid-template-columns: minmax(100px, 300px) minmax(500px, 900px) minmax(100px, 300px);
     gap: 1rem;
     grid-template-areas:
     "o-mne projekty dovednosti"
@@ -193,7 +203,6 @@ h3{
 
 .card {
     background: var(--glass-bg);
-    backdrop-filter: blur(14px);
     border: 1px solid var(--glass-border);
     border-radius: 1.25rem;
     padding: 1.5rem;
@@ -252,30 +261,130 @@ address {
     font-style: normal;
 }
 
-@media (min-width: 40em) {
-  /* TODO */
+@media (max-width: 80em) {
+    .site-header {
+        padding: 0.5rem 2rem;
+    }
+
+    .site-header nav a {
+        font-size: 1.5rem;
+    }
+
+    #obsah {
+        grid-template-columns: minmax(150px, 260px) minmax(400px, 1fr) minmax(150px, 260px);
+        gap: 1rem;
+    }
 }
 
-@media (min-width: 60em) {
-  /* TODO */
+@media (max-width: 60em) {
+    .site-header {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "jmeno"
+            "motto"
+            "nav";
+        padding: 1rem 1.5rem;
+    }
+
+    .site-header nav ul {
+        gap: 1.25rem;
+    }
+
+    .site-header nav a {
+        font-size: 1.35rem;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    #obsah {
+        grid-template-columns: minmax(200px, 1fr) minmax(300px, 2fr);
+        gap: 1.25rem;
+        grid-template-areas:
+            "o-mne projekty"
+            "dovednosti projekty"
+            "dovednosti kontakt";
+    }
+    #dovednosti table,
+    #dovednosti tbody,
+    #dovednosti tr,
+    #dovednosti th,
+    #dovednosti td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #dovednosti thead {
+        display: none;
+    }
+
+    #dovednosti tbody tr {
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        border-radius: 0.75rem;
+        padding: 0.5rem 0.75rem;
+        margin-bottom: 0.5rem;
+    }
+
+    #dovednosti tbody th,
+    #dovednosti tbody td {
+        border: none;
+        border-radius: 0;
+        padding: 0.15rem 0;
+    }
+
+    #dovednosti tbody th {
+        font-size: 1.1rem;
+    }
+
+    #dovednosti tbody td {
+        color: var(--text-muted);
+    }
 }
 
-@media (min-width: 80em) {
-  /* TODO */
+@media (max-width: 40em) {
+    .site-header {
+        padding: 1rem;
+    }
+    .site-header nav ul {
+        gap: 0.75rem 1.25rem;
+        justify-content: space-between;
+    }
+    .site-header nav a {
+        font-size: 1rem;
+    }
+    .site-header p {
+        font-size: 1rem;
+        font-weight: normal;
+    }
+    p {
+        font-size: 1rem;
+    }
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+    main {
+        padding: 0 1rem;
+    }
+
+    #obsah {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        grid-template-areas:
+            "o-mne"
+            "projekty"
+            "dovednosti"
+            "kontakt";
+    }
+
+    .card {
+        padding: 1rem;
+    }
 }
 
-@media (prefers-contrast: more) {
-  /* TODO */
-}
 
-@media (prefers-reduced-motion: reduce) {
-  /* TODO */
-}
-
-@media (prefers-reduced-transparency: reduce) {
-  /* TODO */
-}
-
-@media (forced-colors: active) {
-  /* TODO */
-}
