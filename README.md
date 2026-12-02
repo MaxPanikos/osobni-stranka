@@ -4,8 +4,8 @@ Osobní webová prezentace obsahující sekce O mně, Projekty, Dovednosti a Kon
 
 ## Živá verze
 
-Stránka je nasazena přes GitHub Pages:  
-https://maxpanikos.github.io/[nazev-repozitare]/
+Stránka je nasazena přes GitHub Pages:
+https://maxpanikos.github.io/osobni-stranka/
 
 ## Struktura projektu
 
